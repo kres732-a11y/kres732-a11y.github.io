@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fomintsev — бренд-дизайнер и UX/UI-дизайнер</title>
+<meta name="description" content="Создаю бренды и цифровые продукты, которые помогают бизнесу расти. Брендинг, айдентика, UX/UI, арт-дирекшн.">
+<meta property="og:title" content="Fomintsev — бренд-дизайнер и UX/UI-дизайнер">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EEF0F2;--ink:#0E1116;--mute:#59626D;--rule:#CDD2D8;--acc:#2B4BFF;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Onest,system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.w{max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+header{position:sticky;top:0;z-index:5;background:#EEF0F2ee;backdrop-filter:blur(8px);border-bottom:1px solid var(--rule);padding-top:env(safe-area-inset-top,0)}
+header .w{display:flex;align-items:center;gap:22px;height:60px}
+.logo{font:700 16px Unbounded,sans-serif;text-decoration:none;margin-right:auto}
+nav{display:flex;gap:22px}
+nav a,.tel{text-decoration:none;font-weight:500;font-size:15px}
+nav a:hover{color:var(--acc)}
+.btn{display:inline-block;background:var(--ink);color:#fff;padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:500;border:0;cursor:pointer;font-size:16px}
+.btn:hover{background:var(--acc)}
+.hero{padding:clamp(56px,10vw,130px) 0 clamp(40px,6vw,80px)}
+h1{font:700 clamp(32px,6.4vw,84px)/1.06 Unbounded,sans-serif;letter-spacing:-.03em;margin:0 0 36px;max-width:16em}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px}
+.tags span{border:1px solid var(--ink);border-radius:999px;padding:5px 14px;font-size:14px}
+h2{font:700 clamp(26px,4vw,44px)/1.1 Unbounded,sans-serif;letter-spacing:-.02em;margin:0 0 36px}
+section{padding:clamp(48px,7vw,96px) 0;border-top:1px solid var(--rule)}
+.cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 28px}
+.case{text-decoration:none;display:block}
+.cover{aspect-ratio:4/3;border-radius:10px;background:var(--c) center/cover no-repeat;display:flex;align-items:flex-end;padding:20px;color:#fff;font:700 clamp(22px,3vw,34px)/1.1 Unbounded,sans-serif;overflow:hidden;transition:transform .25s}
+.case:hover .cover{transform:scale(.985)}
+.case.big{grid-column:1/-1}.case.big .cover{aspect-ratio:21/9}
+.case h3{font-size:19px;margin:14px 0 2px}
+.case p{margin:0;color:var(--mute);max-width:34em}
+.case small{color:var(--acc);font-weight:500}
+.more{margin-top:48px}
+.about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,80px)}
+.lead{font-size:clamp(20px,2.4vw,28px);line-height:1.35;margin:0 0 20px}
+.job{display:grid;grid-template-columns:130px 1fr;gap:6px 20px;padding:18px 0;border-top:1px solid var(--rule)}
+.job:first-child{border-top:0;padding-top:0}
+.job time{color:var(--mute);font-variant-numeric:tabular-nums}
+.job b{display:block}
+.job p{margin:4px 0 0;color:var(--mute);font-size:15px}
+.clients{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:0 28px}
+.clients li{padding:16px 0;border-top:1px solid var(--rule)}
+.clients b{display:block;font-size:18px}
+.clients span{color:var(--mute);font-size:14px;line-height:1.4;display:block}
+.contact{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(28px,6vw,80px)}
+.links{display:grid;gap:8px;margin-top:24px}
+.links a{font-size:20px;font-weight:500;text-decoration:none;border-bottom:1px solid var(--rule);padding:6px 0}
+.links a:hover{color:var(--acc)}
+form{display:grid;gap:12px}
+form label{display:grid;gap:4px;font-size:14px;color:var(--mute)}
+form input,form textarea{font:inherit;color:var(--ink);padding:12px 14px;border:1px solid var(--rule);border-radius:8px;background:#fff;width:100%}
+form small{color:var(--mute);font-size:12px}
+footer{border-top:1px solid var(--rule);padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px));color:var(--mute);font-size:14px}
+footer .w{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+footer a{text-decoration:none}
+@media(max-width:820px){
+ nav{display:none}.tel{display:none}
+ .cases,.about,.contact{grid-template-columns:1fr}
+ .case.big .cover{aspect-ratio:4/3}
+ .job{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="w">
+ <a class="logo" href="#top">Fomintsev</a>
+ <nav><a href="#cases">Кейсы</a><a href="#about">Обо мне</a><a href="#contact">Контакты</a><a href="https://drive.google.com/uc?export=download&id=11I4DddBHF0LfNVqXynQG1oexzYALrlAC">Резюме PDF</a></nav>
+ <a class="tel" href="tel:+79811232764">8 981 123 27 64</a>
+</div></header>
+
+<main id="top">
+<div class="w hero">
+ <div class="tags"><span>Брендинг</span><span>Веб-дизайн</span><span>Арт-дирекшн</span><span>Мерч</span></div>
+ <h1>Создаю бренды и цифровые продукты, которые помогают бизнесу расти.</h1>
+ <a class="btn" href="#contact">Связаться</a>
+</div>
+
+<section id="cases"><div class="w">
+ <h2>Кейсы</h2>
+ <div class="cases">
+  <a class="case big" href="https://fomintsev.art/cash-system"><div class="cover" style="--c:#1B2A6B;background-image:url(img/cash.jpg)">Интерфейс кассы 1С</div>
+   <h3>Разработка внутреннего продукта для автоматизации работы шинных центров</h3><small>Product design, UX/UI</small></a>
+  <a class="case" href="https://fomintsev.tilda.ws/pokrishkin"><div class="cover" style="--c:#C8321E;background-image:url(img/pokrishkin.jpg)">Покрышкинъ</div>
+   <h3>Комплексный ребрендинг сети шинных центров</h3><p>Фирменный стиль, коммуникация и цифровые продукты.</p><small>Брендинг, айдентика, UX/UI</small></a>
+  <a class="case" href="https://fomintsev.tilda.ws/bubbleup"><div class="cover" style="--c:#7A4DD8;background-image:url(img/bubbleup.jpg)">Bubble up</div>
+   <h3>Айдентика для сети bubble tea</h3><p>Фирменный стиль, упаковка и оформление точек продаж. Концепт бренд-системы для современного гастро-пространства.</p><small>Брендинг, упаковка, соцсети</small></a>
+  <a class="case" href="https://fomintsev.tilda.ws/gptyres"><div class="cover" style="--c:#0E7C66;background-image:url(img/gptyres.jpg)">Gptyres.ru</div>
+   <h3>Цифровой сервис для подбора шин</h3><p>Современный интерфейс и удобный пользовательский сценарий.</p><small>UX / UI</small></a>
+ </div>
+ <a class="btn more" href="https://fomintsev.tilda.ws/pack">Смотреть все кейсы</a>
+</div></section>
+
+<section id="about"><div class="w about">
+ <div>
+  <h2>Обо мне</h2>
+  <p class="lead">Более 7 лет опыта в брендинге, графическом и UX/UI-дизайне. Разрабатываю айдентику, цифровые продукты и визуальные системы для бизнеса.</p>
+  <p>За последние годы участвовал в проектах для федеральных компаний, локального бизнеса и быстрорастущих стартапов. Студент СПбПУ.</p>
+ </div>
+ <div>
+  <div class="job"><time>2025–2026</time><div><b>Бренд-дизайнер, самозанятый</b><p>Сегодня специализируюсь на брендинге, UX/UI и арт-дирекшне, помогая компаниям создавать сильную визуальную идентичность.</p></div></div>
+  <div class="job"><time>2022–2025</time><div><b>Покрышкинъ</b><p>Руководил дизайн-проектами, выстраивал процессы и создавал визуальные решения для бизнеса.</p></div></div>
+  <div class="job"><time>2019–2020</time><div><b>СИБ Проект, старший дизайнер</b><p>Экспозиции для корпоративных музеев и образовательных центров.</p></div></div>
+  <div class="job"><time>2015–2019</time><div><b>Средовой дизайн, архитектор</b><p>Работал над архитектурными проектами: пространственное мышление, композиция, внимание к деталям. Инженерное образование сформировало системный подход к сложным задачам.</p></div></div>
+ </div>
+</div></section>
+
+<section><div class="w">
+ <h2>С кем работал</h2>
+ <ul class="clients">
+  <li><b>Покрышкинъ</b><span>Сеть шиномонтажных мастерских в Санкт-Петербурге</span></li>
+  <li><b>Квадрошина</b><span>Сеть шиномонтажных мастерских в Санкт-Петербурге и пригородах</span></li>
+  <li><b>Лента</b><span>Сеть супермаркетов, работающая с 1993 года</span></li>
+  <li><b>ГАЗ</b><span>Корпоративный музей «Группы ГАЗ» в Нижнем Новгороде</span></li>
+  <li><b>СИБ Проект</b><span>Экспозиции для корпоративных музеев и образовательных центров</span></li>
+  <li><b>Просто Вася</b><span>Франчайзинговая сеть стрит-фуд кафе, Москва и Санкт-Петербург</span></li>
+  <li><b>Bubble up</b><span>Сеть bubble tea</span></li>
+  <li><b>Студия НИК</b><span></span></li>
+ </ul>
+</div></section>
+
+<section id="contact"><div class="w contact">
+ <div>
+  <h2>Давайте работать вместе</h2>
+  <p class="lead">Ищу интересные проекты и долгосрочное сотрудничество. Если вам нужен дизайнер для создания бренда, интерфейсов или визуальной системы, буду рад обсудить проект.</p>
+  <div class="links">
+   <a href="https://t.me/fomintsevDSGN">@fomintsevDSGN</a>
+   <a href="https://www.behance.net/Fomintsev">behance.net/Fomintsev</a>
+   <a href="mailto:fomintsev.design@gmail.com">fomintsev.design@gmail.com</a>
+   <a href="tel:+79811232764">8 981 123 27 64</a>
+   <a href="https://vk.ru/kres43">ВКонтакте</a>
+  </div>
+ </div>
+ <form id="f">
+  <h3 style="margin:0;font-size:22px">Давайте обсудим проект</h3>
+  <label>Имя<input name="n" required autocomplete="name"></label>
+  <label>Как с вами связаться<input name="c" required placeholder="Telegram, телефон или почта"></label>
+  <label>О проекте<textarea name="m" rows="4"></textarea></label>
+  <button class="btn">Отправить</button>
+  <small>Откроется ваше почтовое приложение с готовым письмом. Нажимая «Отправить», вы соглашаетесь на обработку персональных данных.</small>
+ </form>
+</div></section>
+</main>
+
+<footer><div class="w">
+ <span>© 2026 Fomintsev. Brand Designer, UX/UI Designer</span>
+ <span><a href="https://t.me/fomintsevDSGN">Telegram</a> · <a href="smeta/" rel="nofollow" title="Панель">Панель</a></span>
+</div></footer>
+
+<script>
+document.getElementById('f').addEventListener('submit',e=>{
+ e.preventDefault();const d=new FormData(e.target);
+ const body=`Имя: ${d.get('n')}\nКонтакт: ${d.get('c')}\n\n${d.get('m')}`;
+ location.href='mailto:fomintsev.design@gmail.com?subject='+encodeURIComponent('Заявка с сайта')+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
